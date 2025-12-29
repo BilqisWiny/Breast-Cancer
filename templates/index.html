@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YapPink! Mengenal, Mencegah, Menghadapi Kanker Payudara</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+            color: #333;
+            padding-top: 50px;
+            margin: 0;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        /* Bagian Header */
+        .header-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #FF6F61, #E9434F);
+            color: white;
+            border-radius: 20px;
+            box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.2);
+            margin-left: 20px;
+            margin-right: 20px;
+            transition: transform 0.3s;
+        }
+
+        .header-section:hover {
+            transform: translateY(-5px);
+        }
+
+        .image-section {
+            flex: 1; /* Gambar akan mengambil ruang yang cukup */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 20px; /* Spasi antara gambar dan teks */
+        }
+
+        .image-section img {
+            width: 300px; /* Ukuran tetap */
+            height: 200px; /* Ukuran tetap */
+            max-width: 100%; /* Responsif pada ukuran layar lebih kecil */
+            height: auto; /* Menjaga rasio aspek */
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .text-section {
+            flex: 2; /* Teks akan mengambil ruang yang lebih besar */
+            max-width: 750px;
+            text-align: left; /* Align text ke kiri */
+        }
+
+        .text-section h1 {
+            font-size: 56px;
+            font-weight: 700;
+            margin: 0;
+            line-height: 1.2;
+            letter-spacing: -1px;
+        }
+
+        .text-section h1 small {
+            font-size: 22px;
+            font-weight: 500;
+            color: #FFD3D3;
+        }
+
+        .text-section p {
+            margin-top: 15px;
+            font-size: 18px;
+            color: #FFE8E8;
+            line-height: 1.5;
+        }
+
+        /* Animasi Fade-in untuk intro */
+        .intro-text {
+            background-color: #fff;
+            padding: 30px;
+            margin-top: 30px;
+            border-radius: 10px;
+            font-size: 18px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            color: #555;
+            font-weight: 500;
+            text-align: center;
+            opacity: 0;
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        .container {
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            max-width: 750px;
+            margin-top: 30px;
+            margin-left: auto;
+            margin-right: auto;
+            transition: transform 0.3s;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+        }
+
+        .form-group label {
+            font-weight: 500;
+            color: #444;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            box-shadow: none;
+            border-color: #F9C0AB;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            border-color: #FF6F61;
+            box-shadow: 0 0 5px rgba(255, 111, 97, 0.5);
+        }
+
+        .btn-primary {
+            background-color: #FF6F61;
+            border-color: #FF6F61;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 12px;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: #e9434f;
+            border-color: #e9434f;
+            transform: translateY(-3px);
+            box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background-color: #f8f8f8;
+            color: #333;
+            text-align: center;
+            padding: 15px 20px;
+            margin-top: 50px;
+            border-radius: 10px;
+            margin-left: 20px;
+            margin-right: 20px;
+            box-shadow: 0px -2px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        footer a {
+            color: #FF6F61;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian Judul dan Narasi -->
+    <div class="header-section">
+        <div class="image-section">
+            <img src="https://images.pexels.com/photos/5482984/pexels-photo-5482984.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Ilustrasi Kanker Payudara"> 
+        </div>
+        <div class="text-section">
+            <h1>YapPink! <br><small>Platform Edukasi dan Deteksi Dini Kanker Payudara.</small></h1>
+            <p>
+                Kesehatan payudara adalah bagian penting dari kesejahteraan kita. Mari bersama-sama 
+                mengenali gejala, belajar cara mencegah, dan mengambil langkah bijak untuk menghadapi 
+                tantangan yang ada. Upaya pencegahan yang tepat dapat membuat perbedaan besar.
+            </p>
+        </div>
+    </div>
+
+    <!-- Narasi penjelasan sebelum input form -->
+    <div class="container">
+        <div class="intro-text">
+            <p><strong>Selamat datang di YapPink!</strong></p>
+            <p>Mari kenali kanker payudara, cegah sejak dini, dan hadapi dengan langkah yang tepat.</p>
+        </div>
+    </div>
+
+    <!-- Form Inputan -->
+    <div class="container">
+        <p class="text-center mb-4"><strong>Isi form berikut untuk memulai proses prediksi dan dapatkan rekomendasi yang tepat bagi langkah selanjutnya dalam menjaga kesehatan payudara Anda.</strong></p>
+
+        <form action="/" method="POST">
+            <div class="card p-4">
+                <!-- Fitur Identitas Pasien -->
+                <div class="form-group">
+                    <label for="Nama Pasien">Nama Pasien</label>
+                    <input type="text" class="form-control" id="Nama Pasien" name="Nama Pasien" required>
+                </div>
+                <div class="form-group">
+                    <label for="Usia">Usia</label>
+                    <input type="number" class="form-control" id="Usia" name="Usia" required>
+                </div>
+
+                <!-- Fitur Diagnosa -->
+                <div class="form-group">
+                    <label for="Area Tumor (mm²)">Area Tumor (mm²)</label>
+                    <input type="number" step="any" class="form-control" id="Area Tumor (mm²)" name="Area Tumor (mm²)" required>
+                </div>
+                <div class="form-group">
+                    <label for="Keliling Tumor (mm)">Keliling Tumor (mm)</label>
+                    <input type="number" step="any" class="form-control" id="Keliling Tumor (mm)" name="Keliling Tumor (mm)" required>
+                </div>
+                <div class="form-group">
+                    <label for="Radius Tumor (mm)">Radius Tumor (mm)</label>
+                    <input type="number" step="any" class="form-control" id="Radius Tumor (mm)" name="Radius Tumor (mm)" required>
+                </div>
+                <div class="form-group">
+                    <label for="Poin Konkaf Terburuk (mm)">Poin Konkaf Terburuk (mm)</label>
+                    <input type="number" step="any" class="form-control" id="Poin Konkaf Terburuk (mm)" name="Poin Konkaf Terburuk (mm)" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Prediksi</button>
+            </div>
+        </form>
+
+        <!-- Menampilkan hasil prediksi dan rekomendasi -->
+        {% if prediction_text %}
+            <div class="alert {% if prediction_text == 'Malignant' %}alert-danger{% else %}alert-success{% endif %}">
+                <h4>Hasil Prediksi: <strong>{{ prediction_text }}</strong></h4>
+                {% if prediction_text == 'Malignant' %}
+                    <p><strong>Peringatan:</strong> Hasil ini menunjukkan kanker payudara ganas. Segera lakukan pemeriksaan lebih lanjut dan konsultasikan dengan dokter spesialis untuk evaluasi medis yang lebih mendalam.</p>
+                    <p>Jangan menunda untuk mendapatkan perawatan yang tepat.</p>
+                {% else %}
+                    <p>Hasil ini menunjukkan bahwa tumor Anda jinak. Meski demikian, tetap lakukan pemeriksaan rutin dan ikuti anjuran medis untuk menjaga kesehatan Anda.</p>
+                    <p>Pastikan untuk selalu menjaga pola hidup sehat dan rutin melakukan pemeriksaan.</p>
+                {% endif %}
+            </div>
+        {% endif %}
+    </div>
+
+    <footer>
+        <p>&copy; 2024 YapPink!</p>
+    </footer>
+
+</body>
+</html>
